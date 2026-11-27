@@ -17,6 +17,10 @@ I'm pursuing a Master of Marine Biology at James Cook University, Australia, wit
 - Reproducible reporting with Quarto
 - Git and GitHub version control
 - ArcGIS Pro and Google Earth Pro
+- Unix and Bash command-line workflows
+- Genome and metagenome assembly using Flye
+- Genome binning and quality assessment using MetaBAT2 and CheckM
+- Taxonomic classification and functional annotation
 
 ## 📂 Featured Project
 **[MB5370 — Programming Fundamentals for Marine Science](https://github.com/trishawaghela6162-lgtm/MB5370_Module_1_Coding)**
@@ -28,3 +32,13 @@ To contribute to marine research and conservation through ecological fieldwork, 
 
 ---
 *James Cook University | Master of Marine Biology*
+## Additional MB5370 Projects
+
+- [Module 2 — R for Marine Science](https://github.com/trishawaghela6162-lgtm/R4MarineScience)
+- [Module 3 — Marine Genomics](https://github.com/trishawaghela6162-lgtm/mb5370-workshops)
+- [Black Band Disease Metagenomics](https://github.com/trishawaghela6162-lgtm/bbd-metagenome)
+
+## Marine Science ePortfolio
+
+[View my ePortfolio](https://sites.google.com/view/trishawaghelamarinescienceepor/home)
+
