@@ -21,6 +21,9 @@ I'm pursuing a Master of Marine Biology at James Cook University, Australia, wit
 - Genome and metagenome assembly using Flye
 - Genome binning and quality assessment using MetaBAT2 and CheckM
 - Taxonomic classification and functional annotation
+- - Google Earth Engine and JavaScript
+- Remote sensing and global spatial analysis
+- Satellite-based marine habitat mapping
 
 ## 📂 Featured Project
 **[MB5370 — Programming Fundamentals for Marine Science](https://github.com/trishawaghela6162-lgtm/MB5370_Module_1_Coding)**
