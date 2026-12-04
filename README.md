@@ -37,6 +37,7 @@ To contribute to marine research and conservation through ecological fieldwork, 
 - [Module 2 — R for Marine Science](https://github.com/trishawaghela6162-lgtm/R4MarineScience)
 - [Module 3 — Marine Genomics](https://github.com/trishawaghela6162-lgtm/mb5370-workshops)
 - [Black Band Disease Metagenomics](https://github.com/trishawaghela6162-lgtm/bbd-metagenome)
+-  [Module 4 — Global Scale Analysis](https://github.com/trishawaghela6162-lgtm/MB5370_Module_4_Global_Analysis)
 
 ## Marine Science ePortfolio
 
